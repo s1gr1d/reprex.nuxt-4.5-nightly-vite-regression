@@ -1,0 +1,13 @@
+{
+  "name": "nuxt-vite8-ws-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev -p 3099",
+    "build": "nuxt build",
+    "repro": "NODE_OPTIONS='--import ./_preload.mjs' nuxt dev -p 3099"
+  },
+  "dependencies": {
+    "nuxt": "npm:nuxt-nightly@4.5.0-29706669.2c25c357"
+  }
+}
